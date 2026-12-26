@@ -1,0 +1,566 @@
+{
+ "alloc": {
+  "40% equity": {
+   "8": {
+    "success": 0.7151,
+    "short_by_15": 0.0005,
+    "real_med": 53.517701390952894,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.3407,
+    "short_by_15": 0.0076,
+    "real_med": 2.319577221594706e-14,
+    "real_p5": 0.0
+   }
+  },
+  "50% equity": {
+   "8": {
+    "success": 0.7437,
+    "short_by_15": 0.0022,
+    "real_med": 80.13890248251788,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.437,
+    "short_by_15": 0.017,
+    "real_med": 4.239571418782877e-14,
+    "real_p5": 0.0
+   }
+  },
+  "60% equity": {
+   "8": {
+    "success": 0.7559,
+    "short_by_15": 0.0049,
+    "real_med": 109.8063516546436,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5037,
+    "short_by_15": 0.0304,
+    "real_med": 1.309532152607327,
+    "real_p5": 0.0
+   }
+  },
+  "70% equity": {
+   "8": {
+    "success": 0.7598,
+    "short_by_15": 0.011,
+    "real_med": 140.99881142000305,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5483,
+    "short_by_15": 0.0464,
+    "real_med": 23.00656972553317,
+    "real_p5": 0.0
+   }
+  },
+  "80% equity": {
+   "8": {
+    "success": 0.7588,
+    "short_by_15": 0.0197,
+    "real_med": 172.28985201040675,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5711,
+    "short_by_15": 0.0633,
+    "real_med": 46.49475985645647,
+    "real_p5": 0.0
+   }
+  },
+  "90% equity": {
+   "8": {
+    "success": 0.7522,
+    "short_by_15": 0.0308,
+    "real_med": 206.7874827815005,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5858,
+    "short_by_15": 0.0813,
+    "real_med": 69.61068516964454,
+    "real_p5": 0.0
+   }
+  }
+ },
+ "bucket": {
+  "3-year bucket": {
+   "8": {
+    "success": 0.7309,
+    "short_by_15": 0.0346,
+    "real_med": 198.39756575369495,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.563,
+    "short_by_15": 0.0885,
+    "real_med": 51.6425974125677,
+    "real_p5": 0.0
+   }
+  },
+  "5-year bucket": {
+   "8": {
+    "success": 0.7369,
+    "short_by_15": 0.0274,
+    "real_med": 189.20268291722482,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5611,
+    "short_by_15": 0.0797,
+    "real_med": 45.47973608033797,
+    "real_p5": 0.0
+   }
+  },
+  "7-year bucket": {
+   "8": {
+    "success": 0.7418,
+    "short_by_15": 0.0191,
+    "real_med": 177.2793520269264,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5571,
+    "short_by_15": 0.0652,
+    "real_med": 38.77085101354656,
+    "real_p5": 0.0
+   }
+  },
+  "10-year bucket": {
+   "8": {
+    "success": 0.7495,
+    "short_by_15": 0.0074,
+    "real_med": 150.80668468188895,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5409,
+    "short_by_15": 0.0431,
+    "real_med": 20.67251340561511,
+    "real_p5": 0.0
+   }
+  }
+ },
+ "rules": {
+  "S2 as specified": {
+   "8": {
+    "success": 0.7418,
+    "short_by_15": 0.0191,
+    "real_med": 177.2793520269264,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5571,
+    "short_by_15": 0.0652,
+    "real_med": 38.77085101354656,
+    "real_p5": 0.0
+   }
+  },
+  "S2 with resetting profit line": {
+   "8": {
+    "success": 0.7402,
+    "short_by_15": 0.0189,
+    "real_med": 159.15520050175508,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5479,
+    "short_by_15": 0.0655,
+    "real_med": 29.52364345071775,
+    "real_p5": 0.0
+   }
+  }
+ },
+ "guard": {
+  "Strategy 1": {
+   "8": {
+    "success": 0.8736,
+    "short_by_15": 0.0002,
+    "real_med": 105.52973574172091,
+    "real_p5": 2.9867114072834416e-15,
+    "share_any_cut": 0.6561,
+    "cut_years_med": 10.0,
+    "avg_actual_spend_share": 0.9211000501175888,
+    "at_floor": 0.5921
+   },
+   "10": {
+    "success": 0.6755,
+    "short_by_15": 0.0026,
+    "real_med": 45.62175290093116,
+    "real_p5": 0.0,
+    "share_any_cut": 0.8844,
+    "cut_years_med": 19.0,
+    "avg_actual_spend_share": 0.835351854635967,
+    "at_floor": 0.8373
+   }
+  },
+  "Strategy 2": {
+   "8": {
+    "success": 0.8231,
+    "short_by_15": 0.005,
+    "real_med": 198.22013366476375,
+    "real_p5": 0.0,
+    "share_any_cut": 0.5645,
+    "cut_years_med": 5.0,
+    "avg_actual_spend_share": 0.9117955722267248,
+    "at_floor": 0.4958
+   },
+   "10": {
+    "success": 0.6804,
+    "short_by_15": 0.0223,
+    "real_med": 99.27873174319404,
+    "real_p5": 0.0,
+    "share_any_cut": 0.7795,
+    "cut_years_med": 14.0,
+    "avg_actual_spend_share": 0.8415772669884202,
+    "at_floor": 0.6999
+   }
+  },
+  "70:30 mix": {
+   "8": {
+    "success": 0.857,
+    "short_by_15": 0.0029,
+    "real_med": 162.749979598427,
+    "real_p5": 9.965832955411473e-16,
+    "share_any_cut": 0.568,
+    "cut_years_med": 6.0,
+    "avg_actual_spend_share": 0.9198545844966215,
+    "at_floor": 0.4994
+   },
+   "10": {
+    "success": 0.7146,
+    "short_by_15": 0.0138,
+    "real_med": 90.93203191288843,
+    "real_p5": 0.0,
+    "share_any_cut": 0.7882,
+    "cut_years_med": 16.0,
+    "avg_actual_spend_share": 0.848512029135786,
+    "at_floor": 0.7191
+   }
+  }
+ },
+ "shock": {
+  "S1, Rs 15 L bill in year 10": {
+   "8": {
+    "success": 0.6616,
+    "short_by_15": 0.0076,
+    "real_med": 51.292546683455676,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.3521,
+    "short_by_15": 0.0463,
+    "real_med": 2.4948404779946045e-14,
+    "real_p5": 0.0
+   }
+  },
+  "S2, Rs 15 L bill in year 10": {
+   "8": {
+    "success": 0.7084,
+    "short_by_15": 0.0404,
+    "real_med": 148.66437331198637,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5224,
+    "short_by_15": 0.1016,
+    "real_med": 14.274843441441327,
+    "real_p5": 0.0
+   }
+  },
+  "70:30, Rs 15 L bill": {
+   "8": {
+    "success": 0.7004,
+    "short_by_15": 0.026,
+    "real_med": 106.2412920720461,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.4832,
+    "short_by_15": 0.083,
+    "real_med": 9.889294406557542e-14,
+    "real_p5": 0.0
+   }
+  },
+  "70:30, no bill, Rs 10 L reserve": {
+   "8": {
+    "success": 0.7426,
+    "short_by_15": 0.0077,
+    "real_med": 121.5169717336397,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.5122,
+    "short_by_15": 0.041,
+    "real_med": 5.155061182456692,
+    "real_p5": 0.0
+   }
+  },
+  "70:30, Rs 15 L bill, Rs 10 L reserve": {
+   "8": {
+    "success": 0.6966,
+    "short_by_15": 0.0219,
+    "real_med": 99.6286357945601,
+    "real_p5": 0.0
+   },
+   "10": {
+    "success": 0.4668,
+    "short_by_15": 0.0778,
+    "real_med": 5.85286050044308e-14,
+    "real_p5": 0.0
+   }
+  }
+ },
+ "swp": {
+  "S1": 0.4997,
+  "S2": 0.5731
+ },
+ "proposal": {
+  "7": {
+   "base": {
+    "success": 0.9216,
+    "short_by_15": 0.0004,
+    "real_med": 170.3848766978976,
+    "real_p5": 1.2829332046813978e-14,
+    "share_any_cut": 0.4933,
+    "cut_years_med": 0.0,
+    "avg_actual_spend_share": 0.9447539978577227,
+    "at_floor": 0.4288
+   },
+   "fresh": {
+    "success": 0.9207,
+    "short_by_15": 0.0001,
+    "real_med": 167.2255140378947,
+    "real_p5": 1.2602758810196597e-14,
+    "share_any_cut": 0.4933,
+    "cut_years_med": 0.0,
+    "avg_actual_spend_share": 0.944680172727285,
+    "at_floor": 0.4327
+   }
+  },
+  "8": {
+   "base": {
+    "success": 0.8615,
+    "short_by_15": 0.001,
+    "real_med": 133.9605673976115,
+    "real_p5": 3.5172708955759977e-15,
+    "share_any_cut": 0.6375,
+    "cut_years_med": 10.0,
+    "avg_actual_spend_share": 0.9136115062361135,
+    "at_floor": 0.57
+   },
+   "fresh": {
+    "success": 0.8646,
+    "short_by_15": 0.0005,
+    "real_med": 130.47572539301225,
+    "real_p5": 3.673093186670328e-15,
+    "share_any_cut": 0.6437,
+    "cut_years_med": 10.0,
+    "avg_actual_spend_share": 0.9133413162233648,
+    "at_floor": 0.573
+   }
+  },
+  "9": {
+   "base": {
+    "success": 0.7888,
+    "short_by_15": 0.003,
+    "real_med": 100.77479890178817,
+    "real_p5": 4.2026274163587097e-16,
+    "share_any_cut": 0.7569,
+    "cut_years_med": 16.0,
+    "avg_actual_spend_share": 0.8767692734078403,
+    "at_floor": 0.6915
+   },
+   "fresh": {
+    "success": 0.7825,
+    "short_by_15": 0.0028,
+    "real_med": 98.62170028748417,
+    "real_p5": 1.0676319755881701e-16,
+    "share_any_cut": 0.7643,
+    "cut_years_med": 16.0,
+    "avg_actual_spend_share": 0.8760690096185962,
+    "at_floor": 0.6994
+   }
+  },
+  "10": {
+   "base": {
+    "success": 0.696,
+    "short_by_15": 0.0068,
+    "real_med": 67.71409716135113,
+    "real_p5": 0.0,
+    "share_any_cut": 0.8583,
+    "cut_years_med": 19.0,
+    "avg_actual_spend_share": 0.8348848925160007,
+    "at_floor": 0.7906
+   },
+   "fresh": {
+    "success": 0.6881,
+    "short_by_15": 0.0061,
+    "real_med": 66.02738413475608,
+    "real_p5": 0.0,
+    "share_any_cut": 0.861,
+    "cut_years_med": 19.0,
+    "avg_actual_spend_share": 0.8336800550414628,
+    "at_floor": 0.7956
+   }
+  }
+ },
+ "originals_fresh": {
+  "S1-8": 0.741,
+  "S1-10": 0.4287,
+  "S2-8": 0.7346,
+  "S2-10": 0.555,
+  "CTRL-8": 0.7532,
+  "CTRL-10": 0.5419
+ },
+ "behaviour": {
+  "S1": {
+   "volatility": 0.09920423084154784,
+   "worst_year": -0.13583803858925253,
+   "p_loss_over_20": 0.075,
+   "tax_med": 24.198545764414504,
+   "tax_real_med": 9.292049930641767,
+   "trades_per_year": 2.427301061813662
+  },
+  "S2": {
+   "volatility": 0.16668373716076268,
+   "worst_year": -0.2779494374188962,
+   "p_loss_over_20": 0.803,
+   "tax_med": 39.234518733934934,
+   "tax_real_med": 12.909020906657751,
+   "trades_per_year": 1.9636418594702336
+  },
+  "CTRL": {
+   "volatility": 0.14214611260962667,
+   "worst_year": -0.22302578181036178,
+   "p_loss_over_20": 0.633,
+   "tax_med": 38.017301339567666,
+   "tax_real_med": 12.232251669008576,
+   "trades_per_year": 2.3482983594123925
+  }
+ },
+ "scen_prop": {
+  "A": {
+   "8": {
+    "years": 30,
+    "real": 360.1105584965827,
+    "cut_years": 0
+   },
+   "10": {
+    "years": 30,
+    "real": 201.2471873736862,
+    "cut_years": 7
+   },
+   "S1-8": {
+    "years": 30,
+    "real": 267.054645788594
+   },
+   "S2-8": {
+    "years": 30,
+    "real": 611.6420856828814
+   }
+  },
+  "B": {
+   "8": {
+    "years": 30,
+    "real": 113.71666420968309,
+    "cut_years": 11
+   },
+   "10": {
+    "years": 30,
+    "real": 64.88198075522052,
+    "cut_years": 27
+   },
+   "S1-8": {
+    "years": 30,
+    "real": 61.63096887058336
+   },
+   "S2-8": {
+    "years": 30,
+    "real": 179.85917798504605
+   }
+  },
+  "C": {
+   "8": {
+    "years": 28,
+    "real": 0.0,
+    "cut_years": 22
+   },
+   "10": {
+    "years": 23,
+    "real": 9.322711179510688e-15,
+    "cut_years": 20
+   },
+   "S1-8": {
+    "years": 23,
+    "real": 8.67716547451369e-15
+   },
+   "S2-8": {
+    "years": 24,
+    "real": 0.0
+   }
+  },
+  "D": {
+   "8": {
+    "years": 30,
+    "real": 40.458320584141845,
+    "cut_years": 28
+   },
+   "10": {
+    "years": 26,
+    "real": 4.291451015774177e-14,
+    "cut_years": 25
+   },
+   "S1-8": {
+    "years": 28,
+    "real": 3.25553979686711e-14
+   },
+   "S2-8": {
+    "years": 28,
+    "real": 0.0
+   }
+  },
+  "E": {
+   "8": {
+    "years": 29,
+    "real": 2.5756787678887525e-15,
+    "cut_years": 24
+   },
+   "10": {
+    "years": 22,
+    "real": 3.929168240565464e-14,
+    "cut_years": 20
+   },
+   "S1-8": {
+    "years": 24,
+    "real": 0.0
+   },
+   "S2-8": {
+    "years": 22,
+    "real": 0.0
+   }
+  },
+  "Drev": {
+   "8": {
+    "years": 30,
+    "real": 94.84037544348918,
+    "cut_years": 6
+   },
+   "10": {
+    "years": 30,
+    "real": 56.249937220634976,
+    "cut_years": 23
+   },
+   "S1-8": {
+    "years": 30,
+    "real": 74.36905564735915
+   },
+   "S2-8": {
+    "years": 30,
+    "real": 136.51617910580052
+   }
+  }
+ }
+}

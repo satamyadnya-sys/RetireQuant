@@ -1,0 +1,7 @@
+RetireQuant dashboard and release verification
+Local Python 3.12, Streamlit 1.69.0 and Altair 6.4.0
+PASS: 11 V3 unit tests, 1,260 ledger identities.
+PASS: six dashboard tests, six page navigation states, horizon and scenario filter, 100-path research-form run, repeated-seed determinism, 54 sensitivity rows, baseline and cumulative outcomes.
+PASS: static portfolio all 16 horizon/strategy points agree with saved JSON, linked report and chart assets exist, static JavaScript horizon control updates values, Colab cells compile.
+PASS: started local Streamlit server and reached health endpoint.
+LIMITATION: visual browser screenshot could not be rendered in this runtime because Chromium was unavailable. Native Streamlit AppTest passed; no remote GitHub Actions or cloud deployment performed.

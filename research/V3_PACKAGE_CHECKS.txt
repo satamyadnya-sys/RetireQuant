@@ -1,0 +1,1 @@
+PASS: 540 annual records, 1,260 fund-year ledgers, 54 sensitivity rows, 70 combined rows, raw-path medians, 3 Excel workbooks, notebook JSON and code syntax, source syntax, 6 charts, local HTML links.

@@ -89,6 +89,13 @@ if page=="Overview":
     with st.expander("Watch the RetireQuant Dashboard Walkthrough"):
         st.video("RetireQuant_Explainer.mp4")
         st.caption("A beginner-friendly explanation of the dashboard, financial terms and research findings.")
+    with open("Project Showcase.pdf", "rb") as pdf:
+        st.download_button(
+            label="Download Project Showcase (PDF)",
+            data=pdf.read(),
+            file_name="RetireQuant_Project_Showcase.pdf",
+            mime="application/pdf"
+        )
     st.header("Baseline findings")
     st.caption("Saved, verified 10,000-path study · ₹200 lakh corpus · ₹10 lakh initial annual expense · seed 42")
     horizon=st.select_slider("Study horizon (years)",options=[25,30,35,40],value=30,key='overview_horizon')

@@ -86,6 +86,9 @@ st.markdown('<div class="rq-header"><div class="rq-eyebrow">Retirement simulatio
 st.caption("Research model, not a financial plan or a prediction. All modelled currency values are in Indian rupees.")
 
 if page=="Overview":
+    with st.expander("Watch the RetireQuant Dashboard Walkthrough"):
+        st.video("RetireQuant_Explainer.mp4")
+        st.caption("A beginner-friendly explanation of the dashboard, financial terms and research findings.")
     st.header("Baseline findings")
     st.caption("Saved, verified 10,000-path study · ₹200 lakh corpus · ₹10 lakh initial annual expense · seed 42")
     horizon=st.select_slider("Study horizon (years)",options=[25,30,35,40],value=30,key='overview_horizon')
